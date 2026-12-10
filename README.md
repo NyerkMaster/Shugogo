@@ -12,6 +12,7 @@ A fan-made radar overlay for **Aion 2**. Shugogo isn't made by, endorsed by or a
 - **Your currencies** at the right of the status row: Odyle Energy, and your Nightmare and Ascension Trial attempts and Shugo Festival and Dimensional Invasion keys as the game counts them
 - **Combat:** a DPS meter (everyone's damage, skills and targets; honest about field bosses) and a log of your kills, deaths and assists, with each player's name a link to their Shugo.GG page
 - **A Raid Tracker** (beta) for Abyssal Forge: Ludra: every pull's damage over time, the boss's HP, who died, when and to what, your progress across the nights and the people you've raided with
+- **Ludra's bingo board**: when Ludra's bingo comes, the safe square on a board under the bar the moment the board appears, before it lights in the game, with the squares strikes take turning red; it closes by itself when the safe square lights (⚙ Settings → General turns it off). Recorded on Hard; Normal's board hasn't been recorded yet
 - **Only what you want on screen**: click Radar, Event Timers, Combat, Gains Tracker or Pets in the bar to show each one under it, in any mix, and pop any of them out with **↗** into a window of its own, anywhere on your screens (**↙** puts it back). Shugogo's window and the pop-outs drag by any part that isn't a button or a link
 
 ## The Combat window
